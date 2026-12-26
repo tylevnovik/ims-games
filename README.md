@@ -8,6 +8,21 @@ Transparent, explainable, and extensible game score aggregation system.
 
 **https://tylevnovik.github.io/ims-games/**
 
+## Windows 原生客户端
+
+[IMS Games 桌面版](desktop/README.md) 使用 Rust 和 [GPUI Liquid Glass](https://github.com/tylevnovik/gpui-liquid-glass)，可读取网站公开数据或本地离线包。支持中文别名搜索、评分试算、媒体档案、收藏与三款游戏并排对比。
+
+[下载 Windows x64 离线包](https://github.com/tylevnovik/ims-games/releases/download/desktop-v0.1.0/IMS-Games-windows-x64.zip) · [轻量联网包](https://github.com/tylevnovik/ims-games/releases/download/desktop-v0.1.0/IMS-Games-windows-x64-online.zip) · [v0.1.0 发布说明与校验文件](https://github.com/tylevnovik/ims-games/releases/tag/desktop-v0.1.0)
+
+解压外层 ZIP，双击 `IMS-Games\ims-games.exe`。离线包内的 `ims-data.zip` 请保持压缩状态。按 `Ctrl + K` 搜索游戏。
+
+在装有 Rust MSVC 工具链和 Windows SDK 的电脑上运行以下命令即可启动。首次从源码运行时，如果没有本地快照，客户端会读取网站数据。
+
+```powershell
+Set-Location desktop
+cargo run --locked --release
+```
+
 ## 功能特性
 
 ### 游戏库（/games）
@@ -195,6 +210,7 @@ bun run build
 │   │       ├── methodology.astro    # 算法说明
 │   │       └── data-sources.astro   # 数据来源
 │   └── public/data/            # 静态 JSON 数据（由管线生成）
+├── desktop/                    # Windows 原生客户端与便携包构建工具
 ├── .github/workflows/          # GitHub Actions CI/CD
 └── README.md
 ```

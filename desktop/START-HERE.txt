@@ -1,0 +1,25 @@
+IMS Games    Windows x64
+==========================
+
+请先解压整个文件夹，然后双击 ims-games.exe。无需安装，也无需启动网站或数据库。
+如果同目录包含 ims-data.zip，程序会直接读取离线快照。请保留这个 ZIP 的压缩状态。
+没有本地数据时，程序会从 IMS Games 网站获取索引，并在打开详情时按需联网。
+
+按 Ctrl + K 搜索游戏，按 Ctrl + F 搜索当前列表。用方向键选中一行，按 Enter 打开详情。
+点击评分分布图查看该分数段的评论。点击书签收藏游戏，点击双栏图标对比最多三款游戏。
+按 Alt + ← 返回。按 Ctrl + 8 打开说明与设置，可切换语言、主题、透明效果、动效和数据来源。
+
+收藏、对比和界面偏好保存在 %LOCALAPPDATA%\IMS Games\profile.json。
+数据来源切换只在当前会话生效。自定义评分只用于本地试算，不会修改正式分数。
+评论、摘要和游戏元数据归原权利人所有。依赖项目的声明见 licenses。
+
+Unzip the whole folder and launch ims-games.exe. No installation or local server is needed.
+Leave ims-data.zip compressed beside the executable to use the included snapshot, if present.
+Without local data, the client fetches the index and individual details from the IMS Games website.
+Press Ctrl + 8 for language, data and appearance settings. Ctrl + K searches games.
+Use Ctrl + F for this list, Enter to open a result, and Alt + Left to go back.
+Bookmarks, comparisons and appearance preferences stay in %LOCALAPPDATA%\IMS Games\profile.json.
+Personal scores never affect published scores. See licenses for third-party notices.
+
+https://tylevnovik.github.io/ims-games/
+https://github.com/tylevnovik/ims-games
